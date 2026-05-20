@@ -1,0 +1,160 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <title>Bulls Ring Cricket Academy | Best Cricket Coaching in Vijayapura</title>
+    <meta name="description" content="Join Vijayapura's top-rated cricket academy. Professional coaching by international Level 1 Coach Ravi, 4 astro-turf nets, and elite training.">
+    
+    <!-- Google Fonts: Montserrat (Headings) & Inter (Body) -->
+    <link href="https://fonts.googleapis.com/css2?family=Inter:wght@400;500;600&family=Montserrat:wght@700;800&display=swap" rel="stylesheet">
+    
+    <!-- Tailwind CSS (CDN for rapid development) -->
+    <script src="https://cdn.tailwindcss.com"></script>
+    
+    <!-- Custom Theme Configuration -->
+    <script>
+        tailwind.config = {
+            theme: {
+                extend: {
+                    colors: {
+                        'bulls-red': '#B91C1C',
+                        'pitch-green': '#15803D',
+                        'dark-slate': '#1E293B',
+                    },
+                    fontFamily: {
+                        sans: ['Inter', 'sans-serif'],
+                        heading: ['Montserrat', 'sans-serif'],
+                    }
+                }
+            }
+        }
+    </script>
+    <style>
+        /* Neumorphic shadow for main CTA */
+        .btn-shadow {
+            box-shadow: 0 4px 6px -1px rgba(185, 28, 28, 0.4), 0 2px 4px -1px rgba(185, 28, 28, 0.2);
+        }
+    </style>
+</head>
+<body class="font-sans text-gray-800 bg-gray-50 antialiased">
+
+    <!-- Navigation -->
+    <nav class="bg-white shadow-sm sticky top-0 z-50">
+        <div class="max-w-7xl mx-auto px-4 sm:px-6 lg:px-8 h-20 flex items-center justify-between">
+            <div class="flex-shrink-0 font-heading text-2xl font-extrabold text-bulls-red tracking-tight">
+                BULLS RING
+            </div>
+            <div class="hidden md:flex space-x-8">
+                <a href="#services" class="text-gray-600 hover:text-bulls-red font-medium transition">Facilities</a>
+                <a href="#about" class="text-gray-600 hover:text-bulls-red font-medium transition">Coach Ravi</a>
+                <a href="#reviews" class="text-gray-600 hover:text-bulls-red font-medium transition">Reviews</a>
+            </div>
+            <a href="https://wa.me/YOURNUMBER" class="hidden md:inline-flex items-center justify-center px-6 py-2.5 border border-transparent text-sm font-semibold rounded-md text-pitch-green bg-green-50 hover:bg-green-100 transition">
+                WhatsApp Us
+            </a>
+        </div>
+    </nav>
+
+    <!-- Hero Section -->
+    <header class="relative bg-dark-slate overflow-hidden">
+        <!-- Placeholder for high-quality background action shot -->
+        <div class="absolute inset-0 opacity-40 bg-[url('https://source.unsplash.com/1600x900/?cricket,stadium')] bg-cover bg-center"></div>
+        
+        <div class="relative max-w-7xl mx-auto px-4 sm:px-6 lg:px-8 py-24 lg:py-32 flex flex-col items-center text-center">
+            
+            <!-- Trust Badge -->
+            <div class="inline-flex items-center px-4 py-1.5 rounded-full bg-white/10 backdrop-blur-sm border border-white/20 mb-8">
+                <span class="text-yellow-400 mr-2">★★★★★</span>
+                <span class="text-white text-sm font-medium">Rated 4.6/5 on Google (140+ Reviews)</span>
+            </div>
+            
+            <h1 class="text-4xl sm:text-5xl lg:text-6xl font-heading font-extrabold text-white leading-tight mb-6">
+                Elevate Your Game with <br class="hidden sm:block" />
+                <span class="text-bulls-red">Vijayapura’s Premier</span> Academy
+            </h1>
+            
+            <p class="mt-4 text-lg sm:text-xl text-gray-300 max-w-2xl mx-auto mb-10 font-light">
+                Join 140+ players transforming their skills under internationally certified Coach Ravi. 4 astro-turf wickets, advanced nets, and elite conditioning.
+            </p>
+            
+            <div class="flex flex-col sm:flex-row gap-4 w-full sm:w-auto">
+                <a href="#booking-form" class="w-full sm:w-auto inline-flex items-center justify-center px-8 py-4 border border-transparent text-base font-bold rounded-lg text-white bg-bulls-red hover:bg-red-800 btn-shadow transition duration-200">
+                    🏏 Book a Free Trial Session
+                </a>
+                <a href="https://wa.me/YOURNUMBER" class="w-full sm:w-auto inline-flex items-center justify-center px-8 py-4 border-2 border-white/30 text-base font-bold rounded-lg text-white hover:bg-white/10 transition duration-200 backdrop-blur-sm">
+                    💬 Chat on WhatsApp
+                </a>
+            </div>
+        </div>
+    </header>
+
+    <!-- Quick Stats / Trust Bar -->
+    <div class="bg-white border-b border-gray-200 py-8">
+        <div class="max-w-7xl mx-auto px-4 sm:px-6 lg:px-8">
+            <div class="grid grid-cols-2 md:grid-cols-4 gap-6 text-center">
+                <div>
+                    <div class="text-3xl font-heading font-bold text-dark-slate">Level 1</div>
+                    <div class="text-sm text-gray-500 font-medium mt-1">Dubai Certified Coach</div>
+                </div>
+                <div>
+                    <div class="text-3xl font-heading font-bold text-dark-slate">4+</div>
+                    <div class="text-sm text-gray-500 font-medium mt-1">Astro-Turf Wickets</div>
+                </div>
+                <div>
+                    <div class="text-3xl font-heading font-bold text-dark-slate">3</div>
+                    <div class="text-sm text-gray-500 font-medium mt-1">Daily Training Batches</div>
+                </div>
+                <div>
+                    <div class="text-3xl font-heading font-bold text-dark-slate">#1</div>
+                    <div class="text-sm text-gray-500 font-medium mt-1">Ranked in North Karnataka</div>
+                </div>
+            </div>
+        </div>
+    </div>
+
+    <!-- Booking Form Section (Ready for Backend) -->
+    <section id="booking-form" class="py-16 bg-gray-50">
+        <div class="max-w-3xl mx-auto px-4 sm:px-6 lg:px-8">
+            <div class="bg-white rounded-2xl shadow-xl overflow-hidden border border-gray-100">
+                <div class="px-6 py-8 sm:p-10">
+                    <h3 class="text-2xl font-heading font-bold text-dark-slate mb-2 text-center">Secure Your Spot</h3>
+                    <p class="text-gray-500 text-center mb-8">Only a few slots remaining for the upcoming evening batch.</p>
+                    
+                    <form action="/api/book-trial" method="POST" class="space-y-6">
+                        <div class="grid grid-cols-1 gap-6 sm:grid-cols-2">
+                            <div>
+                                <label for="parent_name" class="block text-sm font-medium text-gray-700">Parent/Guardian Name</label>
+                                <input type="text" name="parent_name" id="parent_name" class="mt-1 block w-full border border-gray-300 rounded-md shadow-sm py-2 px-3 focus:outline-none focus:ring-bulls-red focus:border-bulls-red sm:text-sm" required>
+                            </div>
+                            <div>
+                                <label for="phone" class="block text-sm font-medium text-gray-700">WhatsApp Number</label>
+                                <input type="tel" name="phone" id="phone" class="mt-1 block w-full border border-gray-300 rounded-md shadow-sm py-2 px-3 focus:outline-none focus:ring-bulls-red focus:border-bulls-red sm:text-sm" required>
+                            </div>
+                        </div>
+                        <div>
+                            <label for="child_age" class="block text-sm font-medium text-gray-700">Player's Age</label>
+                            <select id="child_age" name="child_age" class="mt-1 block w-full border border-gray-300 rounded-md shadow-sm py-2 px-3 focus:outline-none focus:ring-bulls-red focus:border-bulls-red sm:text-sm">
+                                <option>8 - 12 Years (Junior)</option>
+                                <option>13 - 15 Years (Intermediate)</option>
+                                <option>16 - 18+ Years (Senior)</option>
+                            </select>
+                        </div>
+                        <button type="submit" class="w-full flex justify-center py-3 px-4 border border-transparent rounded-md shadow-sm text-sm font-bold text-white bg-pitch-green hover:bg-green-700 focus:outline-none focus:ring-2 focus:ring-offset-2 focus:ring-pitch-green transition">
+                            Request Callback & Schedule Trial
+                        </button>
+                    </form>
+                </div>
+            </div>
+        </div>
+    </section>
+
+    <!-- Floating Mobile CTA -->
+    <div class="fixed bottom-0 left-0 right-0 p-4 bg-white border-t border-gray-200 shadow-[0_-4px_6px_-1px_rgba(0,0,0,0.1)] md:hidden z-50">
+        <a href="#booking-form" class="w-full flex justify-center py-3 px-4 rounded-md shadow-sm text-sm font-bold text-white bg-bulls-red hover:bg-red-800">
+            Book Free Trial
+        </a>
+    </div>
+
+</body>
+</html>
